@@ -1,0 +1,10 @@
+[package]
+name = "daa_eval"
+version = "0.1.0"
+edition = "2021"
+description = "Detect-and-avoid bake-off for a UTM corridor. Separate from the DAIDALUS viewer."
+publish = false
+
+[[bin]]
+name = "daa-bakeoff"
+path = "src/bin/bakeoff.rs"
